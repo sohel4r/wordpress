@@ -1,0 +1,9 @@
+config:
+  wordpress-droplet:region: nyc3
+  wordpress-droplet:dropletSize: s-1vcpu-1gb
+  wordpress-droplet:dbPassword:
+    secure: AAABADkFjejqMTc5vmvI6S2SleveyHMikO0zh0QK00FQUGZyHuejXaZhDZu2RhjA3gjZ9l4sxKE=
+  wordpress-droplet:mysqlRootPassword:
+    secure: AAABABV0w+NiP1zTPwt8f66TLGcj8VMGWkLrdBLaWAkHKKckEpSpWNsQO7dtK/q2VbnatS7c7Bc=
+  digitalocean:token:
+    secure: AAABAGGKrgqfOblOS5bR+jkVGeD1yrvptNPVpfvPTaNxyfZH4Sb/bjA/LHgDf6Cv8/c4evS5jhtNo5wgS7EBgbNsFeqrtpTEFBw/Ul0NmSlfXlVUowpYqxJH1Ije1AE9V4QSVXG7XQ==
