@@ -1,0 +1,6 @@
+config:
+  wordpress-droplet:region: nyc3
+  wordpress-droplet:dropletSize: s-1vcpu-1gb
+  digitalocean:token:
+    secure: AAABAGGKrgqfOblOS5bR+jkVGeD1yrvptNPVpfvPTaNxyfZH4Sb/bjA/LHgDf6Cv8/c4evS5jhtNo5wgS7EBgbNsFeqrtpTEFBw/Ul0NmSlfXlVUowpYqxJH1Ije1AE9V4QSVXG7XQ==
+  wordpress-droplet:sshPublicKey: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBV6Ia+es9AtHITZzizrdyxK0wJVF7unZOCpJnBs7Yxb sohel@Sohels-MacBook-Pro.local
