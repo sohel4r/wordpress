@@ -1,0 +1,11 @@
+name: wordpress-droplet
+description: Deploy WordPress on a DigitalOcean Droplet
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: digitalocean-python
